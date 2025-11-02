@@ -1,0 +1,5 @@
+FastAPI
+uvicorn
+sqlite3
+pydantic
+sqlalchemy
